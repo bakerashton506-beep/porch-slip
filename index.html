@@ -59,6 +59,7 @@ p{margin:8px 0}
 /* lists */
 .game{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;border-top:1px solid var(--rule);padding:12px 0}
 .game>button.info{background:none;border:0;text-align:left;padding:0;min-height:44px}
+.story{display:inline-block;font-weight:650;margin-top:3px}
 .name{font-size:20px;font-weight:700;font-stretch:84%}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none}
 .chip{border:1.5px solid var(--rule);background:none;border-radius:6px;padding:8px 13px;min-height:46px;white-space:nowrap;font-weight:600}
@@ -139,7 +140,7 @@ const when=iso=>{const d=new Date(iso),t=d.toLocaleTimeString([],{hour:'numeric'
 let mem={};
 const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):(mem[k]??d)}catch(e){return mem[k]??d}};
 const save=(k,v)=>{mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let slips=load('slips',[]),draft=load('draft',{legs:[],stake:'',odds:'',pay:''}),tab='bets',favMin=-200,gSport='cfb',gDay=0,lastOK=null,failed=false,stories={};
+let slips=load('slips',[]),draft=load('draft',{legs:[],stake:'',odds:'',pay:''}),tab='bets',favMin=-200,gSport='cfb',gDay=0,lastOK=null,failed=false,stories={},storyDate='';
 const saveSlips=()=>save('slips',slips),saveDraft=()=>{save('draft',draft);tray()};
 
 /* ---------- data ---------- */
@@ -282,7 +283,7 @@ async function favs(){
     if(!f.length){none.push(err?S.n+' (didn\u2019t load)':S.n);continue}
     html+=`<h3>${S.n}</h3>`+f.map(({g,side,ml,op})=>{const t=g[side],o=g[side==='home'?'away':'home'];reg(g);
       const mv=op==null||op===ml?'':op>0?`Opened as the underdog at ${sg(op)}`:Math.abs(imp(ml)-imp(op))<.01?'Barely moved since it opened':imp(ml)>imp(op)?`Bigger favorite than the ${sg(op)} it opened at`:`Smaller favorite than the ${sg(op)} it opened at`;
-      return`<div class="game"><button class="info" data-game="${sp}|${g.id}"><span class="name">${t.rank?t.rank+' ':''}${esc(t.n)} ${sg(ml)}</span><br><span>${side==='home'&&!g.neutral?'vs':g.neutral?'vs':'at'} ${o.rank?o.rank+' ':''}${esc(o.n)}, ${esc(g.detail)}</span>${mv?`<br><span class="soft small">${mv}</span>`:''}</button>${addBtn(g,'ml',side)}</div>`}).join('');
+      return`<div class="game"><button class="info" data-game="${sp}|${g.id}"><span class="name">${t.rank?t.rank+' ':''}${esc(t.n)} ${sg(ml)}</span><br><span>${side==='home'&&!g.neutral?'vs':g.neutral?'vs':'at'} ${o.rank?o.rank+' ':''}${esc(o.n)}, ${esc(g.detail)}</span>${mv?`<br><span class="soft small">${mv}</span>`:''}${stories[g.id]?.head?`<br><span class="small story">${esc(stories[g.id].head)}</span>`:''}</button>${addBtn(g,'ml',side)}</div>`}).join('');
   }
   $('#favs')?.closest('main')&&(v.innerHTML=chips+`<div id="favs">${html||'<h3>No favorites that big right now</h3><p>Try a smaller number above, or check back when more lines are posted.</p>'}${none.length&&html?`<p class="soft small" style="margin-top:24px">Nothing at ${favMin} or bigger yet in ${none.join(', ')}.</p>`:''}<p class="soft small">Odds are DraftKings lines from ESPN. Fliff\u2019s can be a little different.</p></div>`);
 }
@@ -332,7 +333,7 @@ async function openGame(sp,id,leg){
   let h=`<p class="name" style="margin-top:18px">${g.state==='pre'?`${esc(A.full)} at ${esc(H.full)}`:`${esc(A.n)} ${A.s}, ${esc(H.n)} ${H.s}`}</p><p class="soft">${esc(g.detail)}${g.tv?' on '+esc(g.tv):''}${A.rec&&H.rec?`. ${esc(A.ab)} ${esc(A.rec)}, ${esc(H.ab)} ${esc(H.rec)}`:''}</p>`;
   const wp=(s.winprobability||[]).at(-1)?.homeWinPercentage,pj=num(s.predictor?.homeTeam?.gameProjection),hp=g.state==='in'?wp:g.state==='pre'&&pj!=null?pj/100:null;
   if(hp!=null){const f=hp>=.5?H:A,p=Math.max(hp,1-hp);h+=`<p class="state" style="margin-bottom:0">ESPN gives ${esc(f.n)} ${pct(p).toLowerCase()}</p><div class="bar" aria-hidden="true"><i style="width:${p*100}%"></i></div>`}
-  const st=stories[id];if(st)h+=`<h3>The story</h3><p>${esc(st.text||st)}</p>`;
+  const st=stories[id];if(st)h+=`<h3>${esc(st.head||'The story')}</h3><p>${esc(st.text)}</p><p class="soft small">Written ${esc(storyDate)}. Injuries can change, so check before you pick.${(st.src||[]).filter(x=>/^https:\/\//.test(x.u)).map(x=>` <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(',')}</p>`;
   if(pre){const row=(n,k,f)=>pre[k]==null&&op[k]==null?'':`<tr><td>${esc(n)}</td><td>${f(op[k])||'\u2013'}</td><td class="${lv?'':'now'}">${f(pre[k])||'\u2013'}</td>${lv?`<td class="now">${f(lv[k])||'\u2013'}</td>`:''}</tr>`,ln=n=>n==null?'':n===0?'Pick':sg(n);
     h+=`<h3>How the line has moved</h3><table><thead><tr><th></th><th>Opened</th><th>${g.state==='pre'?'Now':'At start'}</th>${lv?'<th>Live</th>':''}</tr></thead><tbody>${row(A.n+' to win','ma',sg)}${row(H.n+' to win','mh',sg)}${row(H.n+' spread','sh',ln)}${row('Total','t',x=>x==null?'':String(x))}</tbody></table>`;
     if(op.mh!=null&&pre.mh!=null&&pre.ma!=null&&op.ma!=null){const n=(x,y)=>imp(x)/(imp(x)+imp(y)),dlt=n(pre.mh,pre.ma)-n(op.mh,op.ma);h+=`<p>${Math.abs(dlt)<.015?'The line has barely moved since it opened.':`The line moved toward ${esc(dlt>0?H.n:A.n)} ${g.state==='pre'?'since it opened':'before the game'}, about ${Math.round(Math.abs(dlt)*100)} points of win chance.`}</p>`}}
@@ -552,7 +553,7 @@ $('#stamp').onclick=()=>{if(tab==='bets')poll(true);else{for(const k in cache)de
 document.addEventListener('visibilitychange',tick);setInterval(tick,15000);
 tray();bets();if(slips.length)poll();
 if(location.protocol.startsWith('http')){
-  fetch('stories.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>stories=j.games||{}).catch(()=>{});
+  fetch('stories.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{stories=j.games||{};storyDate=j.updated?new Date(j.updated).toLocaleString([],{weekday:'long',hour:'numeric',minute:'2-digit'}):'';if(tab==='favs')favs()}).catch(()=>{});
   navigator.serviceWorker?.register('sw.js').catch(()=>{});
   if(new URLSearchParams(location.search).has('shared')){history.replaceState(null,'','./');
     caches.open('porch-slip-inbox').then(async c=>{const fs=[];for(const r of await c.keys())fs.push(await(await c.match(r)).blob());await caches.delete('porch-slip-inbox');if(fs.length)readShots(fs);else review('That screenshot didn\u2019t come through. Try sharing it again.')})}

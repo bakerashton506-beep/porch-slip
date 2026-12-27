@@ -1,0 +1,32 @@
+{
+  "updated": "2026-12-27T15:30:00-05:00",
+  "games": {
+    "401873155": {"head": "Giants are down their QB and two corners, but the Lions' top receiver is hurt too",
+      "text": "New York has quarterback Jaxson Dart on injured reserve and both Deonte Banks and Paulson Adebo out at corner. Detroit has won three straight, but Amon-Ra St. Brown is trying to play with a cracked rib and may not be decided until game time. The Lions went from -245 to -289.",
+      "src": [{"n": "Sports Illustrated", "u": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"}]},
+    "401915453": {"head": "Duke's starting quarterback is out, and the line jumped",
+      "text": "Walker Eget had finger surgery and will miss the Holiday Bowl. Arizona opened at -205 and is now -340. Duke has lost three in a row, while Arizona has won two straight behind Noah Fifita and his 29 touchdown passes.",
+      "src": [{"n": "SI on Duke's quarterbacks", "u": "https://www.si.com/college/duke/blue-devils-3-football-players-who-must-step-up-against-arizona"}]},
+    "401874433": {"head": "This line flipped: Memphis went from underdog to -340",
+      "text": "Louisiana Tech opened as the favorite, but one preview says many of its players are in the transfer portal. Memphis isn't a clean pick either. It lost its last two games, and an opt-out tracker lists quarterback Marcus Stokes as a possible absence. Check who is playing before kickoff.",
+      "src": [{"n": "Opt-out tracker", "u": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"}, {"n": "Bowl preview", "u": "https://thegamehaus.com/college-football/2027-servpro-first-responder-bowl-preview/2026/12/18/"}]},
+    "401874342": {"head": "Georgia is rolling, but BYU just knocked out the defending champs",
+      "text": "Georgia has won five straight, including 63-0 over Georgia Tech, and hasn't played since December 5. BYU beat Indiana 31-21 to get here, with quarterback Bear Bachmeier throwing three touchdowns. Georgia lost in this same round last season.",
+      "src": [{"n": "AP on the quarterbacks", "u": "https://kutv.com/sports/georgias-stockton-byus-bachmeier-bring-similar-rugged-cerebral-games-to-peach-bowl"}]},
+    "401874320": {"head": "Best scoring defense in the country against a rested Notre Dame",
+      "text": "Iowa allows just 11.8 points a game and was the only road team to win in the first round, 25-24 at Tennessee. Notre Dame averages 39.3 points and has won five straight, but it has been off for more than a month.",
+      "src": [{"n": "SportsGrid", "u": "https://www.sportsgrid.com/ncaaf/article/predicting-the-top-5-upsets-of-the-2026-college-football-playoff"}]},
+    "401910202": {"head": "Both teams are missing their stars",
+      "text": "San Antonio has won four in a row but is without Victor Wembanyama and De'Aaron Fox. Atlanta is missing Jalen Johnson and CJ McCollum. The Spurs opened at -246 and have slipped since.",
+      "src": []},
+    "401910198": {"head": "The Knicks are big favorites on a four-game losing streak",
+      "text": "New York is 15-16 and hasn't won in four games, though the last loss was by two to the Spurs. Brooklyn has won three of its last five. The Knicks opened at -473 and have come down a little.",
+      "src": []},
+    "401910197": {"head": "Miami has been blown out twice in a row",
+      "text": "The Heat lost their last two by 33 and 46. Charlotte has won four of five, but Kon Knueppel, Coby White and Naz Reid are all out tonight, which helps explain why Miami is still a heavy favorite.",
+      "src": []},
+    "401910196": {"head": "Cleveland beat Washington by 13 in their last meeting",
+      "text": "The Cavaliers have won four of five, including 125-112 over the Wizards. They're still under .500, and Washington has won three of its last five, but it has four players ruled out. Cleveland opened at -511 and is now closer to -400.",
+      "src": []}
+  }
+}
