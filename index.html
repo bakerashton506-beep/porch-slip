@@ -17,7 +17,16 @@
 }
 @media (prefers-color-scheme:dark){:root{
   --paper:#17222a;--ink:#f1f6f8;--soft:#a9bac4;--rule:#34454f;--porch:#0c1b25;--wash:#1f2d36;--none:#3a4c57;--link:#8fd0f7;
-}.btn.main{background:#2b6f99!important;border-color:#2b6f99!important}}
+}}
+/* team colors: the highlighter colors never change, because they mean something */
+:root{--accent:#ffe640;--on-accent:#13212b;--main:#12344a;--on-main:#fff;--faint:#cfe0ea}
+[data-theme=steelers]{--porch:#101010;--accent:#ffb612;--on-accent:#101010;--main:#ffb612;--on-main:#101010;--faint:#ddd8cc;--ink:#141414;--soft:#5a5a57;--rule:#d9d7d1;--wash:#f3f1ec;--none:#e2e0da;--link:#765000}
+[data-theme=tech]{--porch:#003057;--accent:#b3a369;--on-accent:#00213d;--main:#003057;--on-main:#fff;--faint:#d9d3b8;--ink:#0c2238;--soft:#51606e;--rule:#d3d9de;--wash:#f1f3f2;--none:#dfe4e7;--link:#0f5288}
+@media (prefers-color-scheme:dark){
+  :root{--main:#2b6f99}
+  [data-theme=steelers]{--paper:#191919;--main:#ffb612;--porch:#000;--ink:#f6f4ee;--soft:#b8b5ab;--rule:#3a3936;--wash:#262523;--none:#45433f;--link:#ffc64a}
+  [data-theme=tech]{--paper:#0f2132;--porch:#001a30;--main:#b3a369;--on-main:#00182c;--ink:#f1f5f8;--soft:#a9b8c5;--rule:#2c4256;--wash:#18304a;--none:#34506a;--link:#d6c88d}
+}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.4 Archivo,"Roboto","Segoe UI",sans-serif;font-variant-numeric:tabular-nums;padding-bottom:calc(150px + env(safe-area-inset-bottom))}
@@ -25,16 +34,17 @@ button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
 .wrap{max-width:680px;margin:0 auto;padding:0 18px}
-.top{background:var(--porch);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 0 14px}
+.top{background:var(--porch);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 0 12px;border-bottom:4px solid var(--accent)}
 .top .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 h1{font-size:27px;line-height:1.1;font-weight:750;font-stretch:80%;margin:0}
-.stamp{background:none;border:0;color:#cfe0ea;font-size:15px;padding:8px 0;min-height:44px;text-align:right}
+.tools{display:flex;gap:18px;align-items:baseline}
+.stamp{background:none;border:0;color:var(--faint);font-size:15px;padding:8px 0;min-height:44px;text-align:right}
 h2{font-size:24px;font-weight:750;font-stretch:80%;line-height:1.15;margin:0}
 h3{font-size:18px;font-weight:700;margin:26px 0 4px}
 p{margin:8px 0}
 .soft{color:var(--soft)}.small{font-size:15px}
 .btn{border:2px solid var(--ink);background:var(--paper);border-radius:6px;padding:10px 16px;min-height:48px;font-weight:650}
-.btn.main{background:var(--porch);border-color:var(--porch);color:#fff}
+.btn.main{background:var(--main);border-color:var(--main);color:var(--on-main)}
 .btn.quiet{border-color:transparent;color:var(--link);padding-left:0;padding-right:12px;background:none}
 .adds{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 6px}.adds .btn{padding:10px 8px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
@@ -66,16 +76,18 @@ p{margin:8px 0}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--porch);padding-bottom:env(safe-area-inset-bottom);z-index:5}
 nav div{display:flex;max-width:680px;margin:0 auto}
-nav button{flex:1;background:none;border:0;color:#c5d8e3;min-height:60px;font-weight:600;font-size:16px;border-top:4px solid transparent}
-nav button[aria-current=page]{color:#fff;border-top-color:var(--close)}
-.tray{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));background:var(--close);color:var(--mark);z-index:4}
+nav button{flex:1;background:none;border:0;color:var(--faint);min-height:60px;font-weight:600;font-size:16px;border-top:4px solid transparent}
+nav button[aria-current=page]{color:#fff;border-top-color:var(--accent)}
+.tray{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));background:var(--accent);color:var(--on-accent);z-index:4}
 .tray .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:10px;font-weight:650}
-.tray .btn{background:var(--mark);color:#fff;border-color:var(--mark)}
+.tray .btn{background:var(--on-accent);color:#fff;border-color:var(--on-accent)}
+.theme{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--rule);padding:14px 0;min-height:72px}
+.sw{display:flex;height:44px;border:1px solid var(--rule)}.sw i{flex:3}.sw i+i{flex:2}
 dialog{border:0;padding:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;background:var(--paper);color:var(--ink)}
 dialog .wrap{padding-bottom:50px}
 .dhead{position:sticky;top:0;background:var(--porch);color:#fff;z-index:2}
 .dhead .wrap{display:flex;justify-content:space-between;align-items:center;min-height:62px;padding-bottom:0;gap:10px}
-.dhead button:focus-visible{outline-color:var(--close)}
+.dhead button:focus-visible{outline-color:var(--accent)}
 .dhead button{background:none;border:0;color:#fff;min-height:48px;min-width:64px;font-weight:650;text-align:right}
 table{width:100%;border-collapse:collapse;margin-top:8px}
 th,td{text-align:right;padding:9px 0 9px 10px;border-top:1px solid var(--rule);font-weight:400}
@@ -107,7 +119,7 @@ a{color:var(--link)}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><h1 id="title">My bets</h1><button class="stamp" id="stamp" aria-label="Refresh now">Refresh</button></div></header>
+<header class="top"><div class="wrap"><h1 id="title">My bets</h1><div class="tools"><button class="stamp" id="colors">Colors</button><button class="stamp" id="stamp" aria-label="Refresh now">Refresh</button></div></div></header>
 <main class="wrap" id="view"></main>
 <div class="tray" id="tray" hidden><div class="wrap"><span id="traytext"></span><button class="btn" id="trayopen">Review slip</button></div></div>
 <nav aria-label="Main"><div>
@@ -137,11 +149,17 @@ const ymd=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).form
 const today=()=>new Date(Date.now()-4*36e5);
 const addDays=(d,n)=>new Date(+d+n*864e5);
 const when=iso=>{const d=new Date(iso),t=d.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});return ymd(d)===ymd(new Date())?t:d.toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'})+', '+t};
+const THEMES={steelers:['Steelers','Black and gold','#101010','#ffb612'],tech:['Georgia Tech','Navy and gold','#003057','#b3a369'],porch:['Original','Blue and yellow','#12344a','#ffe640']};
 let mem={};
 const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):(mem[k]??d)}catch(e){return mem[k]??d}};
 const save=(k,v)=>{mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let slips=load('slips',[]),draft=load('draft',{legs:[],stake:'',odds:'',pay:''}),tab='bets',favMin=-200,gSport='cfb',gDay=0,lastOK=null,failed=false,stories={},storyDate='';
 const saveSlips=()=>save('slips',slips),saveDraft=()=>{save('draft',draft);tray()};
+
+let theme=load('theme','steelers');if(!THEMES[theme])theme='steelers';
+function paint(){document.documentElement.dataset.theme=theme;document.querySelector('meta[name=theme-color]').content=THEMES[theme][2]}
+paint();
+function colors(){show('Colors','<p>Pick a look. Your bets stay the same.</p>'+Object.entries(THEMES).map(([k,t])=>`<button class="theme" data-theme-pick="${k}" aria-pressed="${k===theme}"><span class="sw" aria-hidden="true"><i style="background:${t[2]}"></i><i style="background:${t[3]}"></i></span><span><span class="name">${t[0]}</span><br><span class="soft small">${t[1]}</span></span><span class="state">${k===theme?'On':''}</span></button>`).join(''))}
 
 /* ---------- data ---------- */
 const cache={};
@@ -233,7 +251,7 @@ async function poll(force){
   failed=bad>0;if(ok||!keys.length)lastOK=new Date();
   saveSlips();polling=false;if(tab==='bets')bets();stamp();
 }
-function stamp(){$('#stamp').textContent=tab!=='bets'?'Refresh':failed?'Scores didn\u2019t load. Tap to retry':lastOK?'Updated '+lastOK.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):'Refresh'}
+function stamp(){$('#stamp').textContent=tab!=='bets'?'Refresh':failed?'Didn\u2019t load. Retry':lastOK?'Updated '+lastOK.toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):'Refresh'}
 function tick(){
   if(document.hidden)return;
   const ls=slips.flatMap(s=>s.legs),hot=ls.some(l=>l.type!=='hand'&&(!l.g||l.g.state==='in'||(l.g.state==='pre'&&new Date(l.g.start)-Date.now()<6e5)));
@@ -300,7 +318,7 @@ function mkLeg(g,type,side,line,odds){
 function toggle(k){const[sp,id,t,s]=k.split('|'),g=known[sp+'|'+id];if(!g)return;
   const i=draft.legs.findIndex(l=>l.ev===id&&l.type===t&&l.side===s);
   if(i>=0)draft.legs.splice(i,1);else draft.legs.push(mkLeg(g,t,s));saveDraft();
-  document.querySelectorAll(`[data-add="${k}"]`).forEach(b=>{const on=i<0;b.setAttribute('aria-pressed',on);if(b.classList.contains('p')){b.style.background=on?'var(--close)':'';b.style.color=on?'var(--mark)':''}else b.textContent=on?'Added':'Add'});
+  document.querySelectorAll(`[data-add="${k}"]`).forEach(b=>{const on=i<0;b.setAttribute('aria-pressed',on);if(b.classList.contains('p')){b.style.background=on?'var(--accent)':'';b.style.color=on?'var(--on-accent)':''}else b.textContent=on?'Added':'Add'});
 }
 function tray(){const n=draft.legs.length;$('#tray').hidden=!n;$('#traytext').textContent=`${n} ${n===1?'leg':'legs'} on your new slip`}
 
@@ -339,7 +357,7 @@ async function openGame(sp,id,leg){
     if(op.mh!=null&&pre.mh!=null&&pre.ma!=null&&op.ma!=null){const n=(x,y)=>imp(x)/(imp(x)+imp(y)),dlt=n(pre.mh,pre.ma)-n(op.mh,op.ma);h+=`<p>${Math.abs(dlt)<.015?'The line has barely moved since it opened.':`The line moved toward ${esc(dlt>0?H.n:A.n)} ${g.state==='pre'?'since it opened':'before the game'}, about ${Math.round(Math.abs(dlt)*100)} points of win chance.`}</p>`}}
   else h+='<div class="note">No betting line is posted for this game yet.</div>';
   if(g.state!=='post'&&!g.off&&!leg){
-    const o=g.odds?.now||pre||{},b=(t,sd,tx)=>{const on=has(g,t,sd);return`<button class="btn p" data-add="${sp}|${id}|${t}|${sd}" aria-pressed="${on}" style="${on?'background:var(--close);color:var(--mark)':''}">${tx}</button>`};
+    const o=g.odds?.now||pre||{},b=(t,sd,tx)=>{const on=has(g,t,sd);return`<button class="btn p" data-add="${sp}|${id}|${t}|${sd}" aria-pressed="${on}" style="${on?'background:var(--accent);color:var(--on-accent)':''}">${tx}</button>`};
     if(!g.odds&&pre)g.odds={open:op,now:pre};
     h+=`<h3>Add to a slip</h3><div class="picks">${b('ml','away',`${esc(A.n)} to win<br>${sg(o.ma)}`)}${b('ml','home',`${esc(H.n)} to win<br>${sg(o.mh)}`)}${o.sh!=null?b('spread','away',`${esc(A.n)}<br>${sg(-o.sh||0)}`)+b('spread','home',`${esc(H.n)}<br>${sg(o.sh)}`):''}${o.t!=null?b('total','over',`Over<br>${o.t}`)+b('total','under',`Under<br>${o.t}`):''}</div>`}
   const inj=(s.injuries||[]).filter(t=>t.injuries?.length);
@@ -520,7 +538,8 @@ async function readShots(files){
 function go(t){tab=t;document.querySelectorAll('nav button').forEach(b=>b.dataset.tab===t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('#view').innerHTML='';scrollTo(0,0);({bets,favs,games})[t]();stamp()}
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
-  if(d.tab)go(d.tab);
+  if(d.themePick){theme=d.themePick;save('theme',theme);paint();const y=dlg.scrollTop;colors();dlg.scrollTop=y}
+  else if(d.tab)go(d.tab);
   else if(d.min){favMin=+d.min;favs()}
   else if(d.sport){gSport=d.sport;games()}
   else if(d.day){gDay+=+d.day;games()}
@@ -547,7 +566,7 @@ document.addEventListener('change',e=>{const d=e.target.dataset;
   else if(d.m){draft[d.m]=e.target.value;saveDraft()}
 });
 $('#file').onchange=e=>{const f=[...e.target.files];e.target.value='';if(f.length)readShots(f)};
-$('#trayopen').onclick=()=>review();$('#dclose').onclick=()=>dlg.close();
+$('#colors').onclick=colors;$('#trayopen').onclick=()=>review();$('#dclose').onclick=()=>dlg.close();
 dlg.addEventListener('close',()=>{openGame.k=null;if(editId){editId=null;draft={legs:[],stake:'',odds:'',pay:''};saveDraft()}});
 $('#stamp').onclick=()=>{if(tab==='bets')poll(true);else{for(const k in cache)delete cache[k];({favs,games})[tab]()}};
 document.addEventListener('visibilitychange',tick);setInterval(tick,15000);
