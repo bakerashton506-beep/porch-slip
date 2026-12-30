@@ -1,78 +1,93 @@
 {
-  "updated": "2026-12-29T04:54:49-05:00",
+  "updated": "2026-12-30T04:54:40-05:00",
   "games": {
     "401873166": {
       "head": "Steelers turn to rookie Drew Allar at quarterback",
-      "text": "Will Howard threw four interceptions in the 16-6 loss to Carolina, so Allar gets the start. Pittsburgh is winless in its last three but still sits a half-game up on the Browns and Patriots. Tennessee is 3-12, though two of those wins came in its last four games. Steelers tight end Pat Freiermuth and Titans receiver Carnell Tate are listed as out.",
+      "text": "Will Howard threw four interceptions in the 16-6 loss to Carolina, so Allar gets the start. Pittsburgh is winless in its last three but still just ahead of the 8-7 Browns. Tennessee is 3-12, though two of those wins came in its last four games. Steelers tight end Pat Freiermuth and Titans receiver Carnell Tate are both questionable.",
       "src": [
         {
           "n": "NFL.com",
           "u": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans"
-        },
-        {
-          "n": "WPXI",
-          "u": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-rookie-drew-allar-start-vs-titans/4ZPURU47TVCQXGM7DFSBRQC744/"
         }
       ]
     },
-    "401874424": {
-      "head": "South Carolina is a big favorite, but it has lost three in a row",
-      "text": "The Gamecocks are without pass rusher Dylan Stewart, who opted out for the draft, and injured receiver Nyck Harbor. East Carolina won four close games in a row before losing 42-16 to Florida Atlantic. One tracker says the Pirates' defensive coordinator was hired by Georgia Tech. South Carolina opened at -550 and is now -600.",
+    "401918098": {
+      "head": "Duke opens its ACC season at Georgia Tech tonight",
+      "text": "Duke is 11-2 and has won five straight, all by at least 11 points, including 68-48 over Texas Tech. Georgia Tech is 8-6 and has gone 2-3 in its last five, though it won its last one 84-74. The game is in Atlanta at 7:30 tonight, and Duke is favored by 20.5.",
       "src": [
         {
-          "n": "Saturday Down South",
-          "u": "https://saturdaydownsouth.com/news/college-football/south-carolina-missing-two-starters-including-captain-for-birmingham-bowl/"
-        },
-        {
-          "n": "Opt-out tracker",
-          "u": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+          "n": "Duke Athletics",
+          "u": "https://goduke.com/news/2026/12/29/mens-basketball-duke-opens-acc-play-wednesday-at-georgia-tech"
         }
       ]
     },
     "401874427": {
-      "head": "Louisville's quarterback is out, and Auburn's price has climbed",
-      "text": "Lincoln Kienholz is listed as out with an injury, and pass rusher Clev Lubin opted out for the draft. Auburn has won four straight, including 30-23 over Alabama. Louisville had also won four in a row before a 24-21 loss to Kentucky. The Tigers opened at -270 and are now -410 for tomorrow morning's kickoff.",
+      "head": "Louisville is short-handed for this morning's game with Auburn",
+      "text": "Louisville is missing quarterback Lincoln Kienholz and running back Isaac Brown to injuries, and pass rusher Clev Lubin opted out. Auburn has no opt-outs and has won four straight, including 30-23 over Alabama. Louisville had also won four in a row before a 24-21 loss to Kentucky. Auburn opened at -270 and is now -485.",
       "src": [
         {
           "n": "Opt-out tracker",
-          "u": "https://www.sportsbookreview.com/picks/college-football/opt-out-tracker-injuries-transfers-coaching-changes-bowl-games-2026-27/"
+          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+        },
+        {
+          "n": "Yahoo Sports",
+          "u": "https://sports.yahoo.com/college-football/articles/auburn-bucks-modern-bowl-trend-211532887.html"
+        }
+      ]
+    },
+    "401874396": {
+      "head": "UCLA and SMU have both lost three in a row",
+      "text": "Both teams have questions at quarterback. UCLA's Nico Iamaleava is out for the season with a knee injury, and SMU's Kevin Jennings may not play because of his ankle. UCLA is 10-3, and one of those three losses went to three overtimes. SMU is 7-5 and lost its last one 35-34 to Stanford. UCLA opened at -185 and is now -298.",
+      "src": [
+        {
+          "n": "Opt-out tracker",
+          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+        }
+      ]
+    },
+    "401873156": {
+      "head": "Lamar Jackson is done for the year, and the Bengals can win the division",
+      "text": "Jackson has a thumb injury, so Jacoby Brissett starts for Baltimore, which is out of the playoff race. A Cincinnati win clinches the AFC North. The Bengals won the first meeting 35-13, but the Ravens' last five games were all decided by three points or less. Cincinnati opened at -130 and is now -516.",
+      "src": [
+        {
+          "n": "Sports Illustrated",
+          "u": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026"
+        }
+      ]
+    },
+    "401874320": {
+      "head": "Iowa's defense against a rested Notre Dame",
+      "text": "Iowa allows just 12.7 points a game and won 25-24 at Tennessee in the first round, but running back Kamari Moulton is out for the season. Notre Dame averages 39.3 points and has won five straight, but it has been off for about a month. The Irish are -395, close to where they opened.",
+      "src": [
+        {
+          "n": "Opt-out tracker",
+          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+        }
+      ]
+    },
+    "401874342": {
+      "head": "Georgia is rolling, but BYU just knocked out the defending champs",
+      "text": "Georgia has won five straight, including 63-0 over Georgia Tech, but hasn't played since December 5. Running back Nate Frazier may not play because of his ankle. BYU beat Indiana 31-21 to get here, with quarterback Bear Bachmeier throwing three touchdowns. Georgia lost in this same round last season.",
+      "src": [
+        {
+          "n": "AP on the quarterbacks",
+          "u": "https://kutv.com/sports/georgias-stockton-byus-bachmeier-bring-similar-rugged-cerebral-games-to-peach-bowl"
+        },
+        {
+          "n": "Opt-out tracker",
+          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
         }
       ]
     },
     "401873169": {
       "head": "Two 12-3 teams, with the NFC North title in play",
-      "text": "Detroit beat the Giants 17-10 last night for its fourth straight win, but running back Jahmyr Gibbs is listed as questionable. Amon-Ra St. Brown played through a broken rib and had 104 yards. Chicago won the first meeting 39-35, and running back Kyle Monangai is doubtful. The Bears opened at -125 and are now -217.",
+      "text": "Both teams have a running back hurt. Chicago's Kyle Monangai is out with a knee sprain, and Detroit's Jahmyr Gibbs is questionable with a bruised hip. The Lions have won four straight since losing the first meeting 39-35. The Bears beat Green Bay 21-19 last time out. Chicago opened at -125 and is now -226.",
       "src": [
         {
           "n": "Yahoo Sports",
           "u": "https://sports.yahoo.com/nfl/articles/lions-set-facto-nfc-north-043910034.html"
         }
       ]
-    },
-    "401873156": {
-      "head": "Baltimore's last five games were all decided by three points or less",
-      "text": "The Ravens went 1-3-1 in those five, and three went to overtime. Safety Kyle Hamilton and cornerback Marlon Humphrey are questionable. Cincinnati has swapped wins and losses for five weeks and is coming off a 41-23 win at Indianapolis. The Bengals opened at -130 and are now -465 for Thursday night.",
-      "src": []
-    },
-    "401874320": {
-      "head": "Iowa's defense against a rested Notre Dame",
-      "text": "Iowa allows just 12.7 points a game and was the only road team to win in the first round, 25-24 at Tennessee. Notre Dame averages 39.3 points and has won five straight, but it has been off for about a month.",
-      "src": []
-    },
-    "401874342": {
-      "head": "Georgia is rolling, but BYU just knocked out the defending champs",
-      "text": "Georgia has won five straight, including 63-0 over Georgia Tech, and hasn't played since December 5. BYU beat Indiana 31-21 to get here, with quarterback Bear Bachmeier throwing three touchdowns. Georgia lost in this same round last season.",
-      "src": [
-        {
-          "n": "AP on the quarterbacks",
-          "u": "https://kutv.com/sports/georgias-stockton-byus-bachmeier-bring-similar-rugged-cerebral-games-to-peach-bowl"
-        }
-      ]
-    },
-    "401873170": {
-      "head": "This opened close to even. Now the 49ers are -1580",
-      "text": "San Francisco opened at -125 and is 13-2, but it just lost 20-9 to Kansas City. Receiver Deebo Samuel and cornerback Deommodore Lenoir are listed as out. Philadelphia is 4-11 and has lost four straight, though the last two were by eight and four points.",
-      "src": []
     }
   }
 }
