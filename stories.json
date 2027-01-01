@@ -1,51 +1,23 @@
 {
-  "updated": "2026-12-31T04:54:35-05:00",
+  "updated": "2027-01-01T04:53:44-05:00",
   "games": {
     "401873166": {
-      "head": "Steelers turn to rookie Drew Allar at quarterback",
-      "text": "Will Howard threw four interceptions in the 16-6 loss to Carolina, so Allar gets the start. Pittsburgh is winless in its last three but still just ahead of the 8-7 Browns. Tennessee is 3-12, though two of those wins came in its last four games. Steelers tight end Pat Freiermuth is back at practice. Titans receiver Carnell Tate sat out Wednesday.",
+      "head": "Steelers start rookie Drew Allar, with the division title now gone",
+      "text": "Will Howard threw four interceptions in the 16-6 loss to Carolina, so Allar gets the start. Pittsburgh is winless in its last three, and Cincinnati clinched the AFC North on Thursday. Tennessee is 3-12, but two of those wins came in its last four games. Steelers kicker Chris Boswell, tight end Pat Freiermuth and Titans receiver Carnell Tate are all questionable.",
       "src": [
         {
           "n": "NFL.com",
           "u": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans"
         },
         {
-          "n": "Steel Curtain Network",
-          "u": "https://steelcurtainnetwork.com/steelers-vs-titans-injury-report-pat-freiermuth-returns-to-practice/"
-        },
-        {
-          "n": "Steelers Depot",
-          "u": "https://steelersdepot.com/2026/12/titans-week-17-wednesday-injury-report-carnell-tate-among-three-dnps-five-others-limited/"
-        }
-      ]
-    },
-    "401874396": {
-      "head": "UCLA and SMU have both lost three in a row",
-      "text": "They play at 2:00 this afternoon, and both have quarterback trouble. UCLA's Nico Iamaleava is out for the season with a knee injury, and SMU's Kevin Jennings may not play because of his ankle. UCLA is 10-3, and one of those losses went to three overtimes. SMU is 7-5 and just lost 35-34 to Stanford. UCLA opened at -185 and is now -355.",
-      "src": [
-        {
-          "n": "Opt-out tracker",
-          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
-        }
-      ]
-    },
-    "401873156": {
-      "head": "Bengals can win the division tonight against a banged-up Ravens team",
-      "text": "Lamar Jackson is done for the year, so Jacoby Brissett starts for Baltimore. Safety Kyle Hamilton, cornerback Marlon Humphrey and tackle Ronnie Stanley are out too. A Cincinnati win clinches the AFC North, and the Bengals took the first meeting 35-13. Still, the Ravens' last five games were all decided by three points or less. Cincinnati opened at -130 and is now -582.",
-      "src": [
-        {
-          "n": "Sports Illustrated",
-          "u": "https://www.si.com/betting/ravens-vs-bengals-prediction-odds-spread-injuries-trends-for-thursday-night-football-in-nfl-week-17-2026"
-        },
-        {
-          "n": "NBC Sports injuries",
-          "u": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+          "n": "Local 10 on the Bengals",
+          "u": "https://www.local10.com/sports/2026/12/31/bengals-clinch-afc-north-title-with-37-30-victory-over-ravens/"
         }
       ]
     },
     "401874320": {
       "head": "Iowa's defense against a rested Notre Dame",
-      "text": "They play at noon tomorrow. Iowa allows just 12.7 points a game and won 25-24 at Tennessee in the first round, but running back Kamari Moulton is out for the season. Notre Dame averages 39.3 points and has won five straight, but it has been off for about a month. The Irish are -395, close to where they opened.",
+      "text": "They play at noon today. Iowa allows just 12.7 points a game and won 25-24 at Tennessee in the first round, but running back Kamari Moulton is out for the season. Notre Dame averages 39.3 points and has won five straight, but it has been off for about a month. The Irish are -395, close to where they opened.",
       "src": [
         {
           "n": "Opt-out tracker",
@@ -55,7 +27,7 @@
     },
     "401874342": {
       "head": "Georgia is rolling, but BYU just knocked out the defending champs",
-      "text": "Georgia has won five straight but hasn't played since December 5. Running back Nate Frazier is off the injury list after an ankle problem, though it isn't settled whether he'll play. BYU beat Indiana 31-21 to get here, with quarterback Bear Bachmeier throwing three touchdowns. Georgia lost in this same round last season. The Bulldogs are -900.",
+      "text": "They play at 4:00 this afternoon. Georgia has won five straight but hasn't played since December 5. Running back Nate Frazier came off the injury list after an ankle problem, but as of Thursday it wasn't settled whether he'll play. BYU beat Indiana 31-21 to get here, with quarterback Bear Bachmeier throwing three touchdowns. The Bulldogs are -900.",
       "src": [
         {
           "n": "AP on the quarterbacks",
@@ -67,9 +39,29 @@
         }
       ]
     },
+    "401874433": {
+      "head": "Louisiana Tech opened as the favorite, but now it's Memphis",
+      "text": "Louisiana Tech lost head coach Sonny Cumbie to New Mexico, so Dan Sharp is filling in. The Bulldogs are 9-4 but dropped their last two to Georgia Southern, 41-3 and 41-17. Memphis is 8-4 and has lost two straight close ones. Its quarterback, Air Noland, is making his first college start. Memphis opened at +114 and is now -425.",
+      "src": [
+        {
+          "n": "Opt-out tracker",
+          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
+        }
+      ]
+    },
+    "401873158": {
+      "head": "The Chargers opened as the favorite, but now it's the Chiefs",
+      "text": "They play Saturday night at 8:00. Los Angeles opened at -125, and now Kansas City is -409. The Chiefs are 10-5 and just beat the 49ers 20-9, but they lost three of the four before that. Receiver Xavier Worthy is out. The Chargers are 3-12, though they have won two of their last three.",
+      "src": []
+    },
+    "401873161": {
+      "head": "The 13-2 Bills visit the 1-14 Dolphins",
+      "text": "Buffalo opened at -355 and is now -1840. The Bills have won four of their last five, but all five were decided by six points or less. Receiver DJ Moore and tight ends Dalton Kincaid and Dawson Knox are questionable. Miami has lost five straight, the last one 22-20 to the Chargers, and quarterback Malik Willis is on injured reserve.",
+      "src": []
+    },
     "401873169": {
       "head": "Two 12-3 teams, with the NFC North title in play",
-      "text": "Detroit running back Jahmyr Gibbs is off the injury report and on track to play after bruising his hip. Chicago is expected to be without running back Kyle Monangai, who hurt his knee. The Lions have won four straight since losing the first meeting 39-35. The Bears beat Green Bay 21-19 last time out. Chicago opened at -125 and is now -234.",
+      "text": "Detroit running back Jahmyr Gibbs is listed as questionable with a bruised hip, though he was reported on track to play. Chicago is expected to be without running back Kyle Monangai, who hurt his knee. The Lions have won four straight since losing the first meeting 39-35. The Bears just beat Green Bay 21-19. Chicago opened at -125 and is now -233.",
       "src": [
         {
           "n": "Yahoo Sports",
@@ -87,7 +79,7 @@
     },
     "401873170": {
       "head": "The Eagles are down to Tanner McKee at quarterback",
-      "text": "Jalen Hurts, Joe Milton and running back Saquon Barkley are all out. Philadelphia is 4-11 and has lost four straight, though the last one was only 17-13 to Houston. The 49ers are 13-2 but just lost 20-9 to Kansas City, and receivers Mike Evans and Deebo Samuel were ruled out last week. San Francisco opened at -125 and is now -1780.",
+      "text": "Jalen Hurts, Joe Milton and running back Saquon Barkley are all out. Philadelphia is 4-11 and has lost four straight, though the last one was only 17-13 to Houston. The 49ers are 13-2 but just lost 20-9 to Kansas City. Running back Christian McCaffrey is doubtful and receiver Mike Evans is questionable. San Francisco opened at -125 and is now -1340.",
       "src": [
         {
           "n": "NBC Sports injuries",
@@ -96,16 +88,6 @@
         {
           "n": "49ers Webzone",
           "u": "https://www.49erswebzone.com/articles/206606-eagles-name-starting-clash-49ers/"
-        }
-      ]
-    },
-    "401874433": {
-      "head": "Louisiana Tech opened as the favorite, but now it's Memphis",
-      "text": "Louisiana Tech lost head coach Sonny Cumbie to New Mexico, so Dan Sharp is filling in. The Bulldogs are 9-4 but dropped their last two to Georgia Southern, 41-3 and 41-17. Memphis is 8-4 and has lost two straight close ones. Its quarterback, Air Noland, is making his first college start. Memphis opened at +114 and is now -410.",
-      "src": [
-        {
-          "n": "Opt-out tracker",
-          "u": "https://www.sportsbettingdime.com/news/college-football/2026-bowl-opt-out-tracker-players-injuries/"
         }
       ]
     }
